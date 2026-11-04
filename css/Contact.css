@@ -1,17 +1,20 @@
 @charset "UTF-8";
  
+.mainContact{
+	display: flex;
+	flex-direction: column;
+	gap:10px;
+	justify-content: center;
+	min-height: calc(100vh - 88px);
+	align-items: center;
+	padding: 20px 0;
+}
 
-
-.divForm{
+.divForm{ 
 	background-color: #1e293b;
 	border:1px solid #27354d;	
-	max-width:500px;
-	width:90%;
-	position:absolute;
-	top:50%;
-	left:50%;
-	transform:translate(-50%,-40%);
-	padding: 5px 10px 5px 10px;
+	
+	padding: 6px 16px;
 	justify-items: center;
 	box-shadow:0 10px 25px rgba(0,0,0,0.3);
 }
@@ -63,7 +66,7 @@
 .btnEnviar:hover{
 	background-color:#1f1f92;
 	color:#e8e8e8;
-	transform:scale(1.1);
+	transform:scale(1.1); 
 }
 
 @media (max-width:768px){
