@@ -10,7 +10,8 @@ body{
 	background-size: cover; /* Image will cover the entire element */
   background-repeat: no-repeat; /* Image will not repeat */
   background-attachment: fixed; /* This makes the background image static  */
-  min-height: 100vh;
+  min-height: calc(100vh - 88px);
+  padding: 20px 0;
 }
 
 .editImagen{
