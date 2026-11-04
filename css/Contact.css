@@ -70,10 +70,7 @@
 }
 
 @media (max-width:768px){
-	.divForm{
-	transform:translate(-50%,-40%);
-	padding: 5px;
-	}
+
 
 	.textGeneral{
 	font-family:'Roboto', Arial, sans-serif;
